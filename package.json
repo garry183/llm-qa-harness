@@ -1,0 +1,13 @@
+{
+  "name": "phase1-llm-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phase 1 LLM QA eval harness (promptfoo + Groq)",
+  "scripts": {
+    "eval": "promptfoo eval",
+    "view": "promptfoo view"
+  },
+  "devDependencies": {
+    "promptfoo": "0.118.0"
+  }
+}
